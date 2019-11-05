@@ -1,2 +1,1 @@
-* Working Groups
-  * [API Working Group]
+[[API Working Group|API Working Group]]
