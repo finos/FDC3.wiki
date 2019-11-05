@@ -16,3 +16,7 @@ FDC3 API standards support the following goals:
   * Meeting number: 667 270 701
   * Meeting link: https://finos.webex.com/finos/j.php?MTID=ma09ba5575c78bfff4f2e50210b0d6021
   * Dial in: +1-240-454-0879 USA Toll
+
+## Meeting Notes
+
+* [2019-10-31 Meeting Notes]
