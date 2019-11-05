@@ -7,5 +7,5 @@ The mission of the Financial Desktop Connectivity and Collaboration Consortium (
 ## Working Groups
 * [Context Data & Intents]
 * [App Directory]
-* [API]
+* [[API|API Working Group]]
 * [Use Cases]
