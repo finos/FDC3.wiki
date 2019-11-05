@@ -33,6 +33,6 @@ Thursday, 31 October 2019 @ 10:00 EST / 14:00 BST
 |:---------|:--------------           |:-------------     |:--                     |
 | 5 min    | Convene & roll call      | Riko Eksteen      |                        |
 | 5 min    | Review action items from previous meetings | Everyone | |
-| 10 mins  | Working group member onboarding: <ul><li>GitHub Teams</li><li>Confluence Members</li></ul> | James Mcleod | |
+| 10 mins  | Working group member onboarding: <ul><li>GitHub Teams</li><li>Confluence Members</li></ul> | James Mcleod | Riko will validate with FINOS Confluence team members, and look at creating an FDC3 API working group team on GitHub. |
 
 
