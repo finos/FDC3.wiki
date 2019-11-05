@@ -19,4 +19,4 @@ FDC3 API standards support the following goals:
 
 ## Meeting Notes
 
-* [[2019-10-31|API WG Meeting Notes 2019-10-31]]
+* [[2019-10-31|API WG Meeting Notes 2019.10.31]]
