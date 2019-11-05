@@ -5,7 +5,7 @@ Thursday, 31 October 2019 @ 10:00 EST / 14:00 BST
 
 | Name            | Organisation  | GitHub ID (optional) |
 |-----------------|---------------|----------------------|
-| Riko Eksteen    | Adaptive      | rikoe                |
+| @rikoe.        | Adaptive      | rikoe                |
 | Mark Valeiras   | ChartIQ       |                      |
 | Leslie Spiro    | Glue42        |                      |
 | James McLeod    | FINOS         |                      |
@@ -19,3 +19,6 @@ Thursday, 31 October 2019 @ 10:00 EST / 14:00 BST
 | Phil Broadbent  | OpenFin       |                      |
 | Vinod Mehta     | FactSet       |                      |
 
+## Outstanding Action Items
+
+ * [ ]
