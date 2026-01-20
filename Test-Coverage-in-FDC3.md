@@ -1,5 +1,3 @@
-# Test Coverage in the FDC3 Project
-
 This page documents how test coverage is collected, aggregated, and reported across the FDC3 monorepo.
 
 ## Overview
